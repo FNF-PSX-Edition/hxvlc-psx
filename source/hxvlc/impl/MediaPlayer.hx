@@ -1,5 +1,6 @@
 package hxvlc.impl;
 
+#if cpp
 import cpp.RawPointer;
 
 import haxe.Int64;
@@ -377,3 +378,4 @@ class MediaPlayer extends Finalizeable
 		return value;
 	}
 }
+#end
